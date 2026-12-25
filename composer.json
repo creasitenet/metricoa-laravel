@@ -1,0 +1,53 @@
+{
+    "name": "creasitenet/metricoa-laravel",
+    "description": "Laravel SDK for Metricoa — track product events with a small, non-blocking client.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["metricoa", "laravel", "analytics", "events"],
+    "homepage": "https://github.com/creasitenet/metricoa-laravel",
+    "authors": [
+        {
+            "name": "Edouard Boissel",
+            "homepage": "https://eboissel.net"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/creasitenet/metricoa-laravel/issues",
+        "source": "https://github.com/creasitenet/metricoa-laravel"
+    },
+    "require": {
+        "php": "^8.2",
+        "illuminate/contracts": "^12.0|^13.0",
+        "illuminate/http": "^12.0|^13.0",
+        "illuminate/support": "^12.0|^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^10.0|^11.0",
+        "phpunit/phpunit": "^11.5|^12.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Metricoa\\Laravel\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Metricoa\\Laravel\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Metricoa\\Laravel\\MetricoaServiceProvider"
+            ],
+            "aliases": {
+                "Metricoa": "Metricoa\\Laravel\\Facades\\Metricoa"
+            }
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
